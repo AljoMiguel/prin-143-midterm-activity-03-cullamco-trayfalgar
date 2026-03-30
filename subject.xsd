@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+xmlns="https://www.example.com"
+elementFormDefault="qualified">
+
+<xs:element name="subject">
+  <xs:complexType>
+    <xs:sequence>
+
+      <xs:element name="class" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:sequence>
+
+            <xs:element name="courseTitle" type="xs:string"/>
+            <xs:element name="teacherName" type="xs:string"/>
+            <xs:element name="creditUnits" type="xs:int"/>
+
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+</xs:schema>
