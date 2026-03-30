@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<banking xmlns="https://www.example.com"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://www.example.com banking.xsd">
+
+  <customerAccount>
+    <fullName>Namikaze Minato</fullName>
+    <accountBalance>100</accountBalance>
+    <accountID>12510102007</accountID>
+  </customerAccount>
+
+</banking>

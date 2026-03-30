@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<entertainment xmlns="https://www.example.com"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://www.example.com entertainment.xsd">
+
+         <film>
+            <movieTitle>Spider-man: Brand New Day</movieTitle>
+            <category>superhero, action-adventure</category>
+            <releaseYear>2026</releaseYear>
+         </film>
+
+         <film>
+            <movieTitle>Inception</movieTitle>
+            <category>Sci-Fi</category>
+            <releaseyear>2010</releaseyear>
+         </film>
+</entertainment>

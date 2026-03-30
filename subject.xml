@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subject xmlns="https://www.example.com"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://www.example.com subject.xsd">
+
+         <class>
+            <courseTitle>Database Systems</courseTitle>
+            <teachername>Prof. Arlene Garcia</teachername>
+            <creditUnits>3</creditUnits>
+         </class>
+
+         <class>
+            <courseTitle>Networking 4</courseTitle>
+            <teachername>Prof. Mikael Ramos</teachername>
+            <creditUnits>4</creditUnits>
+         </class>
+</subject>

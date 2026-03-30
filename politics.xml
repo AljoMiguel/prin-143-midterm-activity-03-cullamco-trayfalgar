@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<politics xmlns="https://www.example.com"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://www.example.com politics.xsd">
+
+         <participant>
+            <fullName>De Luna Juan</fullName>
+            <affiliation>Unity Party</affiliation>
+            <candidateage>35</candidateage>
+         </participant>
+
+         <participant>
+            <fullName>Maria Christina Santos</fullName>
+            <affiliation>Progress Party</affiliation>
+            <candidateage>48</candidateage>
+         </participant>
+</politics>

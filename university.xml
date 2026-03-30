@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<university xmlns="https://www.example.com"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://www.example.com university.xsd">
+
+         <student>
+            <fullName>Carlo Mendoza</fullName>
+            <program>Information Technology (IT)</program>
+            <year>2</year>
+         </student>
+        
+         <student>
+            <fullName>Lisa Fernandez</fullName>
+            <program>Computer Science</program>
+            <year>4</year>
+         </student>
+</university>
